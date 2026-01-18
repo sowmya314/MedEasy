@@ -9,4 +9,5 @@ client = MongoClient(mongo_uri)
 
 db = client.my_database
 users = db.users
+drugs = db.drugs
 

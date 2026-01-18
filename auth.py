@@ -7,11 +7,11 @@ auth = Blueprint('auth', __name__)
 @auth.route("/sign-up", methods=["GET", "POST"])
 def sign_up():
     if request.method == "POST":
-        firstname = request.form.get('firstName')
-        lastname = request.form.get('lastName')
-        password = request.form.get('password1')
+        firstname = request.form.get('first_name')
+        lastname = request.form.get('last_name')
+        password = request.form.get('password')
         email = request.form.get('email')
-        confirm_password = request.form.get('password2')
+        confirm_password = request.form.get('confirm_password')
         if password != confirm_password:
             flash("Passwords do not match", "error")
         elif users.find_one({"email": email}): # user already exists
@@ -23,7 +23,6 @@ def sign_up():
                 'firstname': firstname,
                 'lastname': lastname,
                 })
-            flash("Account creation successful!", "info")
             return redirect(url_for("auth.login"))
     return render_template("sign_up.html")
         
@@ -36,17 +35,11 @@ def login():
             user = users.find_one({"email" : email})
             if user['password'] == password:
                 session["email"] = email
-                return redirect(url_for("home"))
-            else:
-                flash("Invalid username or password. Please try again", "error")
-
-        else:
-            flash("Invalid username or password. Please try again", "error")
+                return redirect(url_for('homescreen'))
             
     return render_template("login.html")    
     
 @auth.route("/logout")
 def logout():
     session.clear()
-    flash("Successfully logged out.", "info")
     return redirect(url_for("auth.login"))
