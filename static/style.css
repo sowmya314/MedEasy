@@ -1,0 +1,515 @@
+/* 
+
+Sign up 
+
+position: relative;
+width: 402px;
+height: 874px;
+
+background: #E9E9E9;
+
+
+ Sign up 
+
+position: absolute;
+width: 168px;
+height: 68px;
+left: 118px;
+top: 35px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 700;
+font-size: 48px;
+line-height: 58px;
+
+color: #000000;
+
+
+
+## Email Address 
+
+position: absolute;
+width: 131px;
+height: 68px;
+left: 35px;
+top: 227px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+## First name 
+
+position: absolute;
+width: 131px;
+height: 68px;
+left: 35px;
+top: 121px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+## Last name
+
+position: absolute;
+width: 131px;
+height: 68px;
+left: 230px;
+top: 121px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+## Enter email address
+
+position: absolute;
+width: 185px;
+height: 68px;
+left: 55px;
+top: 284px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #979797;
+
+
+
+## Rectangle 11 
+
+position: absolute;
+width: 354px;
+height: 74px;
+left: 35px;
+top: 259px;
+
+border: 2px solid #707070;
+filter: drop-shadow(-2px 4px 9px rgba(0, 0, 0, 0.25));
+border-radius: 22px;
+
+
+## Rectangle 14 
+
+position: absolute;
+width: 156px;
+height: 53px;
+left: 35px;
+top: 155px;
+
+border: 2px solid #000000;
+filter: drop-shadow(-2px 4px 9px rgba(0, 0, 0, 0.25));
+border-radius: 12px;
+
+
+## Rectangle 15
+position: absolute;
+width: 156px;
+height: 53px;
+left: 230px;
+top: 155px;
+
+border: 2px solid #000000;
+filter: drop-shadow(-2px 4px 9px rgba(0, 0, 0, 0.25));
+border-radius: 12px;
+
+
+## Group 6
+position: absolute;
+width: 355px;
+height: 128px;
+left: 34px;
+top: 345px;
+
+
+
+## Enter Password 
+
+position: absolute;
+width: 185px;
+height: 68px;
+left: 55px;
+top: 405px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #979797;
+
+
+
+## Password 
+
+position: absolute;
+width: 131px;
+height: 68px;
+left: 34px;
+top: 345px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+## Rectangle 16 
+
+position: absolute;
+width: 354px;
+height: 74px;
+left: 35px;
+top: 379px;
+
+border: 2px solid #707070;
+filter: drop-shadow(-2px 4px 9px rgba(0, 0, 0, 0.25));
+border-radius: 22px;
+
+
+## Group 1 
+
+position: absolute;
+width: 26.87px;
+height: 17.18px;
+left: 343.06px;
+top: 406px;
+
+
+
+## Ellipse 34
+
+box-sizing: border-box;
+
+position: absolute;
+width: 26.87px;
+height: 17.18px;
+left: 343.06px;
+top: 406px;
+
+border: 1.5px solid #479D90;
+
+
+## Ellipse 35 
+
+position: absolute;
+width: 8.54px;
+height: 10px;
+left: 352.06px;
+top: 409px;
+
+border: 1px solid #479D90;
+
+
+## Group 7
+
+position: absolute;
+width: 355px;
+height: 128px;
+left: 34px;
+top: 473px;
+
+
+
+## Re-enter Password 
+
+position: absolute;
+width: 185px;
+height: 68px;
+left: 55px;
+top: 533px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #979797;
+
+
+
+## Confirm Password
+
+position: absolute;
+width: 183px;
+height: 68px;
+left: 34px;
+top: 473px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+## Rectangle 17 
+
+position: absolute;
+width: 354px;
+height: 74px;
+left: 35px;
+top: 507px;
+
+border: 2px solid #707070;
+filter: drop-shadow(-2px 4px 9px rgba(0, 0, 0, 0.25));
+border-radius: 22px;
+
+
+ Group 2 
+
+position: absolute;
+width: 26.87px;
+height: 17.18px;
+left: 343.06px;
+top: 534px;
+
+
+
+Ellipse 34 
+
+box-sizing: border-box;
+
+position: absolute;
+width: 26.87px;
+height: 17.18px;
+left: 343.06px;
+top: 534px;
+
+border: 1.5px solid #479D90;
+
+
+ Ellipse 35
+position: absolute;
+width: 8.54px;
+height: 10px;
+left: 352.06px;
+top: 537px;
+
+border: 1px solid #479D90;
+
+ Line 3 
+
+position: absolute;
+width: 131px;
+height: 0px;
+left: 137px;
+top: 103px;
+
+border: 2px solid #000000;
+
+
+ Group 5 
+
+position: absolute;
+width: 372px;
+height: 18px;
+left: 14px;
+top: 701px;
+
+
+
+or sign up with
+
+position: absolute;
+width: 149px;
+height: 18px;
+left: 128px;
+top: 701px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 700;
+font-size: 21px;
+line-height: 25px;
+
+color: #000000;
+
+
+
+Line 4 
+
+position: absolute;
+width: 109px;
+height: 0px;
+left: 14px;
+top: 716px;
+
+border: 2px solid #000000;
+
+
+ ## Line 5
+
+position: absolute;
+width: 109px;
+height: 0px;
+left: 277px;
+top: 716px;
+
+border: 2px solid #000000;
+
+
+Group 4
+
+position: absolute;
+width: 161px;
+height: 49px;
+left: 225px;
+top: 740px;
+
+
+
+Rectangle 14
+
+position: absolute;
+width: 161px;
+height: 49px;
+left: 225px;
+top: 740px;
+
+background: #FFFFFF;
+box-shadow: -2px 4px 9px rgba(0, 0, 0, 0.25);
+border-radius: 9px;
+
+
+ image 13 
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 239px;
+top: 746px;
+
+background: url(image.png);
+
+Google
+
+position: absolute;
+width: 74px;
+height: 36px;
+left: 284px;
+top: 753px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 18px;
+
+color: #979797;
+
+
+
+Group 3 
+
+position: absolute;
+width: 161px;
+height: 49px;
+left: 14px;
+top: 740px;
+
+
+
+Rectangle 15
+
+position: absolute;
+width: 161px;
+height: 49px;
+left: 14px;
+top: 740px;
+
+background: #FFFFFF;
+box-shadow: -2px 4px 9px rgba(0, 0, 0, 0.25);
+border-radius: 9px;
+
+
+image 14
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 28px;
+top: 746px;
+
+background: url(image.png);
+
+
+ Facebook 
+
+position: absolute;
+width: 74px;
+height: 36px;
+left: 73px;
+top: 753px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 18px;
+
+color: #979797;
+
+
+Rectangle 13
+
+position: absolute;
+width: 372px;
+height: 70px;
+left: 15px;
+top: 613px;
+
+background: #479D90;
+box-shadow: -2px 4px 9px rgba(0, 0, 0, 0.25);
+border-radius: 22px;
+
+
+
+
+position: absolute;
+width: 147px;
+height: 68px;
+left: 137px;
+top: 626px;
+
+font-family: 'Urbanist';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 43px;
+
+color: #E9E9E9;
+
+*/
